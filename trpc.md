@@ -1,11 +1,11 @@
 # tRPC
 
-Front-end and backend type safety without code generation requirements like graphql. For applications using typescript front and back. schema free. typesafe REST 
+Front-end and backend type safety without code generation requirements like graphql. For applications using typescript front and back. schema free. typesafe REST like but calls functions not endpoints!
 - REST
 - Mono repo  
 - reactQuery (under the hood)
 - [tRPC](https://trpc.io/docs/getting-started)
-
+- `getUser(id)` instead of GET `/users/:id`
 
 # tRCP server
 
